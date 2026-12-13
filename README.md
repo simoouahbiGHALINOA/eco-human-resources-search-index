@@ -75,13 +75,13 @@ for related projects and shared tooling.
 </div>
 
 <!-- ECO-SYS PROFILE START -->
-## 🌊 🚢 🔎 📚 🧰 🧆 🐌 Human Resources Search Index
+## 🌊 Human Resources Search Index
 
-**About:** Python SQLite search index for employees, roles, leave and training records.
+**About 🚢:** Python SQLite search index for employees, roles, 🔎 leave and training records. | ECO-SYS
 
-🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-human-resources-search-index/](https://simoouahbighalinoa.github.io/eco-human-resources-search-index/)
+📚 **Website:** [https://simoouahbighalinoa.github.io/eco-human-resources-search-index/](https://simoouahbighalinoa.github.io/eco-human-resources-search-index/)
 
-💻 **Contribute:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🧆
 
-✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+🐌 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
 <!-- ECO-SYS PROFILE END -->
